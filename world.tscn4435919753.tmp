@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ckavqb25bdaul"]
+
+[ext_resource type="MeshLibrary" uid="uid://b1p46f40gmd14" path="res://tileset.tres" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://ckudr8chj1kgo" path="res://player.tscn" id="1_fj7yv"]
+
+[node name="World" type="Node2D" unique_id=1071628116]
+
+[node name="Player" parent="." unique_id=182916797 instance=ExtResource("1_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36118352, 0.2295909, -4.5903606)
+
+[node name="GridMap" type="GridMap" parent="." unique_id=522167773]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+mesh_library = ExtResource("1_f3sb7")
+cell_size = Vector3(1, 1, 1)
+cell_center_y = false
+data = {
+"cells": PackedInt32Array(65535, 65535, 1048576, 65535, 0, 1048576, 65535, 1, 1048576, 0, 65535, 1441792, 0, 0, 1441792, 0, 1, 1441792, 0, 65534, 1441795, 65535, 65534, 655363, 0, 65533, 2, 0, 65532, 2, 65535, 65533, 2, 65535, 65532, 2, 65535, 65531, 2, 0, 65531, 2, 65534, 65533, 2, 65534, 65532, 2, 65534, 65531, 2, 1, 65531, 2, 1, 65532, 2, 1, 65533, 2, 1, 65534, 655360, 2, 65533, 1441792, 2, 65532, 1441792, 2, 65531, 1441792, 1, 65530, 0, 0, 65530, 0, 65535, 65530, 0, 65534, 65530, 0, 65533, 65531, 1048576, 65533, 65532, 1048576, 65533, 65533, 1048576, 65533, 65534, 655361, 2, 65534, 1441793, 65534, 65534, 655360, 65533, 65530, 1048577, 2, 65530, 1, 65535, 2, 655361, 0, 2, 1441793, 114, 199, 655361)
+}
